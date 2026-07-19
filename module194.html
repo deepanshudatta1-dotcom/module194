@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Zoo</title>
+</head>
+<style>
+    /* Page Background */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Main Heading */
+h1 {
+    color: #ffffff;
+    font-size: 42px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Description */
+p {
+    color: #f8f9fa;
+    font-size: 18px;
+}
+
+/* Zoo Container */
+#zoo {
+    width: 60%;
+    margin: 30px auto;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Each Zone */
+.zone {
+    background: #e8f5e9;
+    border-left: 6px solid #4CAF50;
+    padding: 15px;
+    margin: 15px 0;
+    font-size: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.zone:hover {
+    background: #c8e6c9;
+    transform: scale(1.03);
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 18px;
+    color: white;
+    background: #4CAF50;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2e7d32;
+    transform: scale(1.05);
+}
+
+/* Animal Names */
+span {
+    font-weight: bold;
+    color: #1565C0;
+}
+</style>
+<body>
+    <h1>My Zoo</h1>
+    <p> Use javascript and the DOM to add animals to each cage!</p>
+
+    <!--
+    DOM tree: zoo is the parent element node.
+    zone divs are child element nodes. animals names inside each span are text nodes.
+-->
+    <div id="zoo">
+        <div class="zone">Zone 1;<span id="zone1"></span></div>
+        <div class="zone">Zone 2;<span id="zone2"></span></div>
+    <div class="zone">Zone 3;<span id="zone3"></span></div>
+    <div class="zone">Total Animals: <span id="totalAnimals"></span></div>
+    </div>
+    <br>
+    <button onclick="openzoo()">open the zoo!</button>
+        <p id="zoo-status"></p>
+<script>
+    function openzoo() {
+        /* task 1: add your first animal to zone 1*/
+        document.getElementById("zone1").innerHTML= "Lion";
+    
+        /*task 2: add your second animal to zone 2*/
+        document.getElementById("zone2").innerHTML= "Elephant";
+    
+        /*task 3: add your third animal to zone 3*/
+        document.getElementById("zone3").innerHTML= "Giraffe";
+    
+        /*task 4: update the total animals count*/
+        document.getElementById("totalAnimals").innerHTML= "3";
+        
+        /*task 5: change the zoo background color*/
+        document.getElementById("zoo").style.backgroundColor = "lightgreen";
+
+        /* task 6: use the document object to show the page title */
+        document.getElementById("zoo-status").innerHTML = document.title + " is now open!";
+ 
+ }
+</script>
+</body>
+</html>
